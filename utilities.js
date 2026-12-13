@@ -1,12 +1,16 @@
 window.onload = function() {
     const modeToggle = document.getElementById("mode-toggle");
     
+    const logo = document.getElementById("logo")
+
     modeToggle.addEventListener("click", function() {
         document.body.classList.toggle("dark-mode");
         if (document.body.classList.contains("dark-mode")) {
             modeToggle.textContent = "Switch to Light Mode";
+            logo.src = "images/dark_mode_logo.png";
         } else {
             modeToggle.textContent = "Switch to Dark Mode";
+            logo.src = "images/tierra-logo.png";
         }
     });
 
