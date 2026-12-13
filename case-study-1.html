@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My web design, programming, and art portfolio">
+    <meta name="keywords" content="HTML, HTML5, GitHub, GitHub Codespaces, Portfolio, Photography, Web Design, Programming">
+    <meta name="author" content="Tierra Parham">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Helium Governance Analyzer</title>
+    <script src="utilities.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/granim/2.0.0/granim.min.js"></script>
+</head>
+<body>
+    <!-- Gradient Bar (from Granim.js example website: https://sarcadass.github.io/granim.js/examples.html) -->
+    <div class="gradient-bar">
+        <canvas id="canvas-basic"></canvas>
+    </div>
+    <header>
+        <a href="/"><img id="logo" src="images/tierra-logo.png" alt="Tierra's logo"></a>
+        <button id="mode-toggle">Switch to Dark Mode</button>
+        <p id="case-study">DATA ANALYSIS • CASE STUDY</p>
+        <h1 class="case-study-1-title">Helium Governance Analyzer</h1>
+        <p id="case-study-1-description">AN INTERACTIVE DATA ANALYSIS APPLICATION</p>
+    </header>
+    <main>
+        <section id="overview">
+            <div class="container">
+                <h2>Overview</h2>
+                <p>The Helium Governance Analyzer is an interactive data analysis application designed to explore Helium Improvement Proposals (HIPs) and evaluate voting power distribution, voting participation, and decentralization. The project provided an opportunity to demonstrate the mastery of Python programming, statistical analysis, and software development using real-world datasets.
+                </p>
+            </div>
+            <div class="container">
+                <div class="role-tools">
+                    <div class="rt-items">
+                        Role: Developer
+                    </div>
+                    <div class="rt-items">
+                        Tools: Python, Streamlit, Pandas, Plotly
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="problem">
+            <div class="container">
+                <h2>The Problem</h2>
+                <p>Examining complex datasets and identifying patterns can be challenging. There is a need for a centralized application that makes Helium Imporovement Proposal (HIP) governance data easier to analyze and understand.
+                </p>
+            </div>
+        </section>
+        <section id="solution">
+            <div class="container">
+                <h2>The Goal & Solution</h2>
+                <p>The goal was to develop a centralized Helium Governance Analysis application that transforms historical HIP governance and token-voting data into statistical insights and interactive visualizations.</p>
+                <img id="case-study-image" src="images/HIP-Governance-Analyzer.jpeg" alt="HIP Governance Analyzer Dashboard">
+                <p id="under-pic">The Streamlit application consists of three main components:</p>
+                
+                <ul>
+                    <li><strong>Governance Dashboard:</strong> Provides an overview of HIP governance activity, visualizes historical voting margin trends, and examines proposal outcomes across different topic categories.</li>
+                    <li><strong>HIP Analyzer:</strong> Allows users to investigate individual proposals, identify voting power concentration among the largest wallets, and evaluate the Nakamoto and Gini coefficients for inequality of voting power distribution. </li>
+                    <li><strong>HIP Comparison Tool:</strong> Enables users to select two HIP proposals and compare their governance information.</li>
+                </ul>
+
+            </div>
+        </section>
+        <section id="development">
+            <div class="container">
+                <h2>Design & Development</h2>
+                <p>Data management, statistical analysis, user interface development, and application execution were separated into individual Python files and pages. This was done to improve the organization, readability, and reusability of the code while all files work together to produce a cohesive application.
+                <img id="case-study-image" src="images/HGA_flow.jpeg" alt="HIP Governance Analyzer workflow diagram">
+                <p>The project is organized into the following files:</p>
+                
+                <ul>
+                    <li><strong>hip_data.py:</strong> Handles reading, loading, cleaning, and filtering datasets.</li>
+                    <li><strong>analysis.py:</strong> Performs statistical calculations and data analysis.</li>
+                    <li><strong>interface.py:</strong> Contains Streamlit functions that display the application's information and interactive elements.</li>
+                    <li><strong>Helium_Governance_Analyzer.py:</strong> Executes the main governance dashboard.</li>
+                    <li><strong>1_HIP_Analyzer.py:</strong> Executes the individual HIP analysis page.</li>
+                    <li><strong>2_HIP_Comparison_Tool.py:</strong> Executes the HIP comparison page.</li>
+                </ul>
+
+            </div>
+        </section>
+        <section id="challenges">
+            <div class="container">
+                <h2>Challenges</h2>
+                <p>This application was developed as an honors projected for a programming course at Michigan State University. Prior to enrollment in the course, I had no experince with the the resources, processes, and third-party libraries (Visual Studio Code, Git, GitLab, Pandas, Streamlit, Plotly) used to develop the Helium Governance Analyzer. A large amount of time spent on this project went into researching the functions and features of Pandas, Streamlit, and Plotly to determine which tools would be the most effective for efficiently producing the application.</p> 
+                    
+                <p>Having never used Visual Studio Code or GitLab, I ran into trouble with losing code progress. The failure to push code successfully to GitLab highlighted the importance of version control.</p>
+                
+                <p>Additionally, as someone who is new to data analysis, I had to research important metrics to calculate when performing data analysis. This introduced me to the the Nakamoto and Gini coefficients, which were later included in the application.</p>
+                
+                <p>Learning and applying unfamiliar concepts and processes throughout the development process brought uncertainty. However, the Helium Governance Analyzer allowed me to grow as a programmer. It enhanced my ability to work with real-world datasets, develop applications, and perform data analysis. This project has provided me with knowledge, skills, and experience that will continue to benefit me throughout my professional career.</p>
+            </div>
+        </section>
+        <section id="methodology">
+            <div class="container">
+                <h2>Data Analysis & Methodolgy</h2>
+                <p>The application incoporates several metrics to evaluate governance data, including vote date, proposal outcome, HIP approval rate, quorum success rate, average vote margin, total voting power cast, average voting power cast, voting power held by the top 5, 10, 20, 50, and 100 wallets, the Nakamoto coefficient, and the Gini coefficient. 
+                <p>While many of these metrics could be pulled from the csv file directly or calculated using Pandas methods (such as mean(), max(), min()), the Nakamoto and Gini coefficients required additional calculations.</p>
+                
+                <p><strong>Nakamoto Coefficient</strong></p>
+                <p>The nakamoto coefficient represents the minimum number of wallets required to collectively control at least 50% of total voting power. This metric is used to measure voting power concentration.</p>
+                
+                <p><strong>Gini Coefficient</strong></p>
+                <p>The gini coefficient evaluates how evenly voting power is distributed. This metric is used to measure inequality ranging from 0 (everyone has identical voting weight) to 1 (one address holds everything).</p>
+
+                <p>An interpretation message is also displayed along with the coefficients to give the user a better understanding of what the values mean for the data they are analyzing. This provides more ways to evaluate voting power distribution.</p>
+            </div>
+        </section>
+        <section id="final-outcome">
+            <div class="container">
+                <h2>Final Outcome & Features</h2>
+                <h3>Page 1: Overall Helium Governance Analyzer</h3>
+                <p><strong>Purpose: </strong>Allow the user to view information for all Helium Improvement Proposals (HIPs)</p>
+                <img id="case-study-image" src="images/gov_analysis.jpeg" alt="Governance by Topic Categories feature">
+                <p id="under-pic"><strong>Features:</strong></p>
+
+                <ul>
+                    <li>A governance overview and voting analytics dashboard</li>
+                    <li>An interactive line chart to display the monthly average percentage of 'Yes' votes (vote margin) over time</li>
+                    <li>An interactive bar chart showing the distribution of passed, rejected, and withdrawn HIPs across topic categories with its corresponding table</li>
+                </ul>
+
+                <h3>Page 2: Individual HIP and Wallet Analyzer</h3>
+                <p><strong>Purpose: </strong>Allow the user to view information for individual HIPs and their wallet-voting</p>
+                <img id="case-study-image" src="images/indiv_hip_analyzer.jpeg" alt="Individual HIP analysis feature">
+
+                <p id="under-pic"><strong>Features:</strong></p> 
+                
+                <ul>
+                    <li>A proposal selection dropdown menu to allow the user to select a top N number of wallets to analyze</li>
+                    <li>A DataFrame to review top wallet information</li>
+                    <li>A metric showing the top N wallets' combined percentage of total voting power</li>
+                    <li>A table showing the cumulative voting power concentration held by the top 5, 10, 20, 50, and 100 wallets and its corresponding interactive bar chart</li>
+                    <li>Display of the Nakamoto and Gini coefficients along with their corresponding interpretations to explain voting power distribution</li>
+                </ul>
+                
+                <h3>Page 3: HIP Comparison Tool</h3>
+                <p><strong>Purpose: </strong>Allow the user to compare HIPs side-by-side</p>
+                <img id="case-study-image" src="images/hip_comparison.jpeg" alt="HIP comparison analysis feature">
+
+                <p id="under-pic"><strong>Features:</strong></p>
+                <ul>
+                    <li>Proposal selection dropdown menus that allow the user to select two HIPs to compare</li>
+                    <li>A HIP comparison dashboard displaying metrics including the vote date, vote outcome, topic category, vote margin, whether the HIP met quorum, and the total voting power cast</li>
+                    <li>A table showing the cumulative voting power concentration held by the top 5, 10, 20, 50, and 100 wallets for each HIP and its corresponding interactive bar chart</li>
+                    <li>Display of the Nakamoto and Gini coefficients for each HIP along with a comparison explaining which HIP has greater voting power concentration and which has a more equal distribution of voting power</li>
+                </ul>
+            </div>
+        </section>
+        <section id="project-link">
+            <div class="container">
+                <h2>Interested in the project?</h2>
+                <p>Explore the Helium Governance Analyzer and its interactive elements!</p>
+                <p>Instructions to install the required software and launch the application can be found here:</p>
+                <a href="https://github.com/tierrapham/token-voting-power-analysis" class="in-text-link">GitHub Repository</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
