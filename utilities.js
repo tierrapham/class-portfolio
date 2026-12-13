@@ -1,5 +1,3 @@
-alert("Welcome to my portfolio! Please note that this website is still under construction and may not be fully functional.");
-
 window.onload = function() {
     const modeToggle = document.getElementById("mode-toggle");
     
