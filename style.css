@@ -300,13 +300,13 @@ footer {
    font-weight: bold;
    margin-top: 15px;
 }
-#case-study-image {
+.case-study-image {
    max-width: 100%;
    width: 75%;
    display: block;
    margin: 20px auto;
 }
-#under-pic {
+.under-pic {
    margin-top: 25px;
 }
 .role-tools {
