@@ -360,11 +360,11 @@ body.dark-mode #project-link {
 }
 
 body.dark-mode #project-link h2 {
-    color: var(--primary-bg);
+    color: var(--ink-black);
 }
 
 body.dark-mode #project-link p {
-    color: var(--primary-bg);
+    color: var(--ink-black);
 }
 
 body.dark-mode #project-link .in-text-link {
