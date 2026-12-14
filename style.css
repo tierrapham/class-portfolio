@@ -233,7 +233,27 @@ nav ul li a:hover {
   }
 }
 /* End of the CSS styling that Copilot generated. */
- 
+
+/* AI Prompt: Improve CSS for the responsive layout of the dark mode button (#mode-toggle) because Im confused. Please do not change the HTML or sections outside of the mode-toggle feature. Please add comments explaining the code.*/
+@media (max-width: 600px) {
+   header {
+      margin: 0 10px;
+   }
+   #mode-toggle {
+      position: static;
+      display: block;
+      width: fit-content;
+      max-width: 100%;
+      margin: 10px auto 20px;
+      padding: 8px 12px;
+      font-size: 12px;
+   }
+   #logo {
+      margin-bottom: 10px;
+   }
+}
+/* End of the CSS styling that Copilot generated. */
+
 footer {
    padding: 1rem 0;
    text-align: center;
